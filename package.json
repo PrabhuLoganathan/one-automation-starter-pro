@@ -1,0 +1,47 @@
+{
+  "name": "one-automation-starter-pro",
+  "private": true,
+  "workspaces": [
+    "packages/web-e2e",
+    "packages/mobile-web",
+    "packages/mobile-app"
+  ],
+  "scripts": {
+    "test:web": "npm -w packages/web-e2e run test",
+    "test:web:ui": "npm -w packages/web-e2e run test:ui",
+    "test:mobile-web": "npm -w packages/mobile-web run test",
+    "test:mobile-web:ui": "npm -w packages/mobile-web run test:ui",
+    "test:android:real": "npm -w packages/mobile-web run test:android:real",
+    "appium": "npm -w packages/mobile-app run appium",
+    "test:native:android": "npm -w packages/mobile-app run test:android",
+    "test:native:ios:sim": "npm -w packages/mobile-app run test:ios:sim",
+    "test:native:ios:real": "npm -w packages/mobile-app run test:ios:real",
+    "test:native:ios:real:debug": "npm -w packages/mobile-app run test:ios:real:debug",
+    "allure:merge": "ts-node tools/allure-merge.ts",
+    "allure:serve": "allure serve ./reports/merged",
+    "typecheck": "tsc -p tsconfig.base.json --noEmit",
+    "lint": "eslint .",
+    "fmt": "prettier -w .",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "*.{ts,js,json,md,yml,yaml}": [
+      "prettier -w"
+    ],
+    "*.{ts,js}": [
+      "eslint --fix"
+    ]
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^19.5.0",
+    "@commitlint/config-conventional": "^19.5.0",
+    "@types/chai": "^5.2.3",
+    "allure-commandline": "^2.29.0",
+    "eslint": "^9.11.0",
+    "husky": "^9.1.5",
+    "lint-staged": "^15.2.9",
+    "prettier": "^3.3.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}

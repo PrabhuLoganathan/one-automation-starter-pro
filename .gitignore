@@ -1,0 +1,11 @@
+node_modules
+.playwright
+reports/**/allure-report
+reports/merged
+coverage
+.DS_Store
+.env
+.idea
+.vscode
+husky/_/husky.sh
+/packages/web-e2e/allure-results

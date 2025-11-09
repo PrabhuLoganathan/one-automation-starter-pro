@@ -1,0 +1,23 @@
+{
+  "name": "mobile-app",
+  "private": true,
+  "scripts": {
+    "appium": "appium",
+    "test:android": "wdio run wdio.android.conf.ts",
+    "test:ios:sim": "wdio run wdio.ios.sim.conf.ts",
+    "test:ios:real": "wdio run wdio.ios.real.conf.ts",
+    "test:ios:real:debug": "wdio run wdio.ios.real.conf.ts --logLevel debug"
+  },
+  "devDependencies": {
+    "@wdio/cli": "^9.0.0",
+    "@wdio/local-runner": "^9.0.0",
+    "@wdio/mocha-framework": "^9.0.0",
+    "@wdio/appium-service": "^9.0.0",
+    "@wdio/allure-reporter": "^9.0.0",
+    "appium": "^2.11.0",
+    "chai": "^5.1.0",
+    "dotenv": "^16.4.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}

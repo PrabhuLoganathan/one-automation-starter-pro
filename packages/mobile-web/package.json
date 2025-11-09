@@ -1,0 +1,12 @@
+{
+  "name": "mobile-web",
+  "private": true,
+  "scripts": {
+    "test": "playwright test -c playwright.mobile.config.ts",
+    "test:ui": "playwright test --ui -c playwright.mobile.config.ts",
+    "test:android:real": "playwright test -c playwright.mobile.config.ts --grep '@android-real'"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.2"
+  }
+}
